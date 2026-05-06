@@ -8,11 +8,12 @@
 ## Node style (placeholders are replaced once).
 ## Default is the current style for nodes.
 #
-# style: label;image=%image%;whiteSpace=wrap;html=1;rounded=0;fillColor=%fill%;strokeColor=%stroke%;
+# style: label;image=%image%;whiteSpace=wrap;html=1;rounded=0;fillColor=%fill%;strokeColor=%stroke%;imageWidth=28;imageHeight=47
 #
+# 
 ## Parent style for nodes with child nodes (placeholders are replaced once).
 #
-# parentstyle: swimlane;whiteSpace=wrap;html=1;childLayout=stackLayout;horizontal=1;horizontalStack=0;resizeParent=1;resizeLast=0;collapsible=1;
+# parentstyle: swimlane;whiteSpace=clip;html=1;horizontal=1;horizontalStack=0;resizeParent=1;resizeLast=0;collapsible=1;
 #
 ## Style to be used for objects not in the CSV. If this is - then such objects are ignored,
 #
@@ -107,7 +108,7 @@
 #
 ## Padding for autosize. Default is 0.
 #
-# padding: -12
+# padding: 0
 #
 ## Comma-separated list of ignored columns for metadata. (These can be
 ## used for connections and styles but will not be added as metadata.)
@@ -134,6 +135,6 @@
 ## verticalflow, horizontalflow, organic, circle, orgchart or a JSON string as used in
 ## Layout, Apply. Default is auto.
 #
-# layout: "mxOrgChartLayout"
+# layout: "auto"
 #
 ## ---- CSV below this line. First line are column names. ----
